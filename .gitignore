@@ -1,0 +1,18 @@
+# 강의 자료 (업로드 제외)
+01_lecture/
+
+# AURIX Studio / TASKING 빌드 산출물
+TriCore Debug*/
+TriCore Release*/
+*.o
+*.d
+*.src
+*.elf
+*.hex
+*.map
+*.mdf
+
+# 기타
+.metadata/
+*.bak.tmp
+Thumbs.db
